@@ -51,7 +51,6 @@ CLASS net/minecraft/class_492 net/minecraft/client/gui/screen/ingame/MerchantScr
 			ARG 2 offer
 			ARG 3 onPress
 		METHOD method_1_12404 getNarrationForStack (Lnet/minecraft/class_1799;)Lnet/minecraft/class_2561;
-			ARG 0 stack
 		METHOD method_1_12405 drawBuyItem (Lnet/minecraft/class_332;Lnet/minecraft/class_1799;Lnet/minecraft/class_1799;II)V
 			ARG 1 context
 			ARG 2 displayedFirstBuyItem

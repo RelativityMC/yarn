@@ -83,7 +83,6 @@ CLASS net/minecraft/class_7594 net/minecraft/client/network/message/MessageHandl
 		COMMENT @return whether the message was actually displayed
 		ARG 1 params
 		ARG 2 message
-		ARG 3 decorated
 		ARG 4 sender
 		ARG 5 onlyShowSecureChat
 		ARG 6 receptionTimestamp

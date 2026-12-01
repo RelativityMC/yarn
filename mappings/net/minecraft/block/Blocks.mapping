@@ -455,11 +455,6 @@ CLASS net/minecraft/class_2246 net/minecraft/block/Blocks
 		ARG 0 state
 	METHOD method_36461 (Lnet/minecraft/class_2680;)I
 		ARG 0 state
-	METHOD method_39537 (Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;Lnet/minecraft/class_238;)Z
-		ARG 0 state
-		ARG 1 world
-		ARG 2 pos
-		ARG 3 type
 	METHOD method_41421 (Lnet/minecraft/class_2680;)I
 		ARG 0 state
 	METHOD method_41422 (Lnet/minecraft/class_2680;)I

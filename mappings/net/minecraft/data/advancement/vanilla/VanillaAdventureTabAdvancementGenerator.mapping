@@ -5,6 +5,8 @@ CLASS net/minecraft/class_2412 net/minecraft/data/advancement/vanilla/VanillaAdv
 	FIELD field_1_8750 entityTypes Lnet/minecraft/class_7871;
 	FIELD field_1_8751 items Lnet/minecraft/class_7871;
 	FIELD field_1_8752 structures Lnet/minecraft/class_7871;
+	FIELD field_1_9282 lootTables Lnet/minecraft/class_7871;
+	FIELD field_1_9283 recipes Lnet/minecraft/class_7871;
 	FIELD field_11294 MONSTERS Ljava/util/List;
 	FIELD field_35091 OVERWORLD_HEIGHT I
 	FIELD field_35092 OVERWORLD_MAX_Y I
@@ -12,6 +14,12 @@ CLASS net/minecraft/class_2412 net/minecraft/data/advancement/vanilla/VanillaAdv
 	FIELD field_35094 OVERWORLD_BEDROCK_LAYER_HEIGHT I
 	FIELD field_60599 LOGGER Lorg/slf4j/Logger;
 	FIELD field_60600 EXCEPTIONS Ljava/util/Map;
+	METHOD method_1_8950 (Lnet/minecraft/class_161$class_162;Lnet/minecraft/class_5321;)V
+		ARG 2 template
+	METHOD method_1_8951 (Lnet/minecraft/class_161$class_162;Lnet/minecraft/class_7803$class_8905;)V
+		ARG 2 template
+	METHOD method_1_8952 getRecipe (Lnet/minecraft/class_2960;)Lnet/minecraft/class_6885;
+		ARG 1 id
 	METHOD method_10336 requireListedMobsKilled (Lnet/minecraft/class_161$class_162;Ljava/util/List;)Lnet/minecraft/class_161$class_162;
 		ARG 1 builder
 		ARG 2 entityTypes
@@ -29,10 +37,13 @@ CLASS net/minecraft/class_2412 net/minecraft/data/advancement/vanilla/VanillaAdv
 		ARG 1 parent
 		ARG 2 biomeSourceListPreset
 	METHOD method_51689 requireAllExclusiveTrimmedArmor (Lnet/minecraft/class_161$class_162;)Lnet/minecraft/class_161$class_162;
+		ARG 1 builder
 	METHOD method_51691 requireTrimmedArmor (Lnet/minecraft/class_161$class_162;)Lnet/minecraft/class_161$class_162;
+		ARG 1 builder
 	METHOD method_51692 requireSalvagedSherd (Lnet/minecraft/class_161$class_162;)Lnet/minecraft/class_161$class_162;
 		ARG 1 builder
 	METHOD method_51815 requirePlacedBlockReadByComparator (Lnet/minecraft/class_2248;)Lnet/minecraft/class_175;
+		ARG 1 block
 	METHOD method_51816 (Lnet/minecraft/class_2248;Lnet/minecraft/class_2350;)Lnet/minecraft/class_8548$class_8549;
 		ARG 2 facing
 	METHOD method_51817 (Lnet/minecraft/class_2350;)Lnet/minecraft/class_5341$class_210;

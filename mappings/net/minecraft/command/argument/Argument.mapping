@@ -12,6 +12,8 @@ CLASS net/minecraft/class_1_2055 net/minecraft/command/argument/Argument
 	METHOD method_1_12882 getSerializer ()Lnet/minecraft/class_1_2055$class_1_2060;
 	METHOD method_1_12883 cast (Lcom/mojang/brigadier/arguments/ArgumentType;)Lnet/minecraft/class_1_2055$class_1_2056;
 		ARG 0 argumentType
+	METHOD method_1_13210 castAndGetArgument (Lcom/mojang/brigadier/arguments/ArgumentType;)Lnet/minecraft/class_1_2055;
+		ARG 0 argumentType
 	CLASS class_1_2056 ArgumentType
 		METHOD listSuggestions (Lcom/mojang/brigadier/context/CommandContext;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
 			ARG 1 context

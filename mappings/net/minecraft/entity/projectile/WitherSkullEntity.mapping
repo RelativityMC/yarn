@@ -5,6 +5,7 @@ CLASS net/minecraft/class_1687 net/minecraft/entity/projectile/WitherSkullEntity
 		ARG 1 world
 		ARG 2 owner
 		ARG 3 velocity
+	METHOD method_1_13455 createExplosion ()V
 	METHOD method_7502 setCharged (Z)V
 		ARG 1 charged
 	METHOD method_7503 isCharged ()Z

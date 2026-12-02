@@ -1,3 +1,9 @@
 CLASS net/minecraft/class_3674 net/minecraft/client/util/Clipboard
+	FIELD field_1_9031 LOGGER Lorg/slf4j/Logger;
+	METHOD method_1_13446 setWithHeapText (Ljava/lang/String;)Z
+		ARG 0 contents
+	METHOD method_1_13447 setWithStackText (Ljava/lang/String;)Ljava/lang/Boolean;
+		ARG 0 contents
 	METHOD method_15977 get ()Ljava/lang/String;
 	METHOD method_15979 set (Ljava/lang/String;)V
+		ARG 1 contents

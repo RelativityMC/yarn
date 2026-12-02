@@ -11,3 +11,7 @@ CLASS net/minecraft/class_1_860 net/minecraft/world/gen/densityfunction/Interval
 		METHOD method_1_10215 getBucket (F)I
 			ARG 1 value
 	CLASS class_1_1587 SingleThresholdSampler
+		METHOD method_1_10821 isBelowThreshold (F)Z
+			ARG 1 input
+		METHOD method_1_10822 selectSampler (Z)Lnet/minecraft/class_1_1519;
+			ARG 1 belowThreshold

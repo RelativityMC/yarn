@@ -23,3 +23,4 @@ CLASS net/minecraft/class_1_1008 net/minecraft/client/friend/gui/widget/FriendLi
 		ARG 1 context
 	METHOD method_1_11471 getTextHeight ()I
 	METHOD method_1_11472 getPlayerName ()Ljava/lang/String;
+	METHOD method_1_13457 getDisplayedPlayerName ()Lnet/minecraft/class_2561;

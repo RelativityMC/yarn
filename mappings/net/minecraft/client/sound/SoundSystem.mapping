@@ -1,6 +1,7 @@
 CLASS net/minecraft/class_1140 net/minecraft/client/sound/SoundSystem
 	FIELD field_1_2038 changeTracker Lnet/minecraft/class_1_360;
 	FIELD field_1_2039 audioDeviceInfo Lnet/minecraft/class_1_355;
+	FIELD field_1_11891 missingSounds Ljava/util/Set;
 	FIELD field_5550 ticks I
 	FIELD field_5551 preloadedSounds Ljava/util/List;
 	FIELD field_5552 soundManager Lnet/minecraft/class_1144;
@@ -41,6 +42,8 @@ CLASS net/minecraft/class_1140 net/minecraft/client/sound/SoundSystem
 		ARG 1 sound
 		ARG 2 soundSet
 		ARG 3 volume
+	METHOD method_1_11491 (Lnet/minecraft/class_6880$class_6883;)V
+		ARG 1 soundEvent
 	METHOD method_4835 isPlaying (Lnet/minecraft/class_1113;)Z
 		ARG 1 sound
 	METHOD method_4837 reloadSounds ()V
@@ -90,7 +93,8 @@ CLASS net/minecraft/class_1140 net/minecraft/client/sound/SoundSystem
 	METHOD method_19762 resumeAll ()V
 	METHOD method_20185 tick (Z)V
 		ARG 1 paused
-	METHOD method_20304 getDebugString (Lnet/minecraft/class_1_1714;)V
+	METHOD method_20304 addDebugFact (Lnet/minecraft/class_1_1714;)V
+		ARG 1 factBuilder
 	METHOD method_22139 playNextTick (Lnet/minecraft/class_1117;)V
 		ARG 1 sound
 	METHOD method_24878 hasRepeatDelay (Lnet/minecraft/class_1113;)Z

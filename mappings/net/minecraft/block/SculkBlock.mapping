@@ -1,10 +1,16 @@
 CLASS net/minecraft/class_7125 net/minecraft/block/SculkBlock
+	METHOD method_1_7704 (Lnet/minecraft/class_2680;)Z
+		ARG 0 state
+	METHOD method_1_11061 (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_6880;)V
+		ARG 2 sound
 	METHOD method_41474 shouldNotDecay (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;)Z
 		ARG 0 world
 		ARG 1 pos
 	METHOD method_41475 getExtraBlockState (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_5819;Lnet/minecraft/class_7128;)Lnet/minecraft/class_2680;
 		ARG 1 world
 		ARG 2 pos
+		ARG 3 random
+		ARG 4 spreadManager
 	METHOD method_41476 getDecay (Lnet/minecraft/class_7128;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;I)I
 		ARG 0 spreadManager
 		ARG 1 cursorPos

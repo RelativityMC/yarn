@@ -2354,6 +2354,7 @@ CLASS net/minecraft/class_1297 net/minecraft/entity/Entity
 	METHOD method_68259 popQueuedCollisionCheck ()V
 	METHOD method_68260 tickBlockCollisions (Ljava/util/List;Z)V
 		ARG 1 checks
+		ARG 2 handleFall
 	METHOD method_70666 teleportSpectatingPlayers (Lnet/minecraft/class_5454;Lnet/minecraft/class_3218;)V
 		ARG 1 teleportTarget
 		ARG 2 from

@@ -16,9 +16,14 @@ CLASS net/minecraft/class_1_245 net/minecraft/datafixer/file/fix/StructuresFileF
 		ARG 1 structuresOut
 	METHOD method_1_1929 requestStructureDataFile (Lnet/minecraft/class_1_233;Lnet/minecraft/class_1_206;Ljava/lang/String;)Lnet/minecraft/class_1_203;
 		ARG 0 tracker
+		ARG 1 paths
 		ARG 2 structureName
 	METHOD method_1_1930 (Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;JLcom/mojang/serialization/Dynamic;Ljava/lang/String;)V
 		ARG 4 id
+	METHOD method_1_1931 (J)Lnet/minecraft/class_1_245$class_1_247;
+		ARG 0 chunkPos
+	METHOD method_1_1932 (J)Lnet/minecraft/class_1_245$class_1_247;
+		ARG 0 chunkPos
 	METHOD method_1_1933 (Lnet/minecraft/class_1_233;)Lnet/minecraft/class_1_228$class_1_230;
 		ARG 0 tracker
 	METHOD method_1_1934 (Lnet/minecraft/class_1_233;Ljava/lang/String;)Lnet/minecraft/class_1_203;
@@ -40,11 +45,15 @@ CLASS net/minecraft/class_1_245 net/minecraft/datafixer/file/fix/StructuresFileF
 		ARG 2 value
 	METHOD method_1_1942 (Lnet/minecraft/class_2487;Ljava/lang/String;Lit/unimi/dsi/fastutil/longs/LongSet;)V
 		ARG 1 name
+		ARG 2 indices
 	METHOD method_1_1943 fixChunks (Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;Lnet/minecraft/class_1_196;Lnet/minecraft/class_2487;Lnet/minecraft/class_1_27;)V
 		ARG 0 structureInfoByChunkPos
 		ARG 1 chunkFixer
 		ARG 2 context
 		ARG 3 progress
+	METHOD method_1_13414 requestStructureDataFile (Lnet/minecraft/class_1_233;Ljava/lang/String;)Lnet/minecraft/class_1_203;
+		ARG 0 tracker
+		ARG 1 name
 	CLASS class_1_246 Dimension
 	CLASS class_1_247 StructureInfo
 		FIELD comp_1_176 indices Ljava/util/Map;

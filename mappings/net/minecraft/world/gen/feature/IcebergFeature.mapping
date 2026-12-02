@@ -1,12 +1,19 @@
 CLASS net/minecraft/class_3074 net/minecraft/world/gen/feature/IcebergFeature
+	METHOD method_1_7073 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+		ARG 0 instance
 	METHOD method_13414 isAirBelow (Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z
 		ARG 1 world
 		ARG 2 pos
-	METHOD method_13415 (IILnet/minecraft/class_2338;Lnet/minecraft/class_1936;ZDLnet/minecraft/class_2338;II)V
+	METHOD method_13415 carveLayer (IILnet/minecraft/class_2338;Lnet/minecraft/class_1936;ZDLnet/minecraft/class_2338;II)V
+		ARG 1 size
 		ARG 2 y
 		ARG 3 pos
 		ARG 4 world
 		ARG 5 placeWater
+		ARG 6 angle
+		ARG 8 offset
+		ARG 9 sizeX
+		ARG 10 sizeZ
 	METHOD method_13416 decreaseValueNearTop (III)I
 		ARG 1 y
 		ARG 2 height
@@ -15,32 +22,36 @@ CLASS net/minecraft/class_3074 net/minecraft/world/gen/feature/IcebergFeature
 		ARG 1 y
 		ARG 2 height
 		ARG 3 factor
-	METHOD method_13418 (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;IIZI)V
+	METHOD method_13418 erodeTop (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;IIZI)V
 		ARG 1 world
 		ARG 2 pos
+		ARG 3 factor
 		ARG 4 height
-	METHOD method_13419 (Lnet/minecraft/class_5819;III)I
+		ARG 5 elliptical
+		ARG 6 size
+	METHOD method_13419 getUpperLayerRadius (Lnet/minecraft/class_5819;III)I
 		ARG 1 random
 		ARG 2 y
 		ARG 3 height
-		ARG 4 factor
+		ARG 4 diameter
 	METHOD method_13420 isSnowOrIce (Lnet/minecraft/class_2680;)Z
 		ARG 0 state
-	METHOD method_13421 (IILnet/minecraft/class_2338;ILnet/minecraft/class_5819;)D
-		ARG 1 x
-		ARG 2 z
+	METHOD method_13421 getFuzzyDistance (IILnet/minecraft/class_2338;ILnet/minecraft/class_5819;)D
+		ARG 1 offsetX
+		ARG 2 offsetZ
 		ARG 3 pos
+		ARG 4 radius
 		ARG 5 random
 	METHOD method_13422 clearSnowAbove (Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;)V
 		ARG 1 world
 		ARG 2 pos
-	METHOD method_13424 getDistance (IILnet/minecraft/class_2338;IID)D
-		ARG 1 x
-		ARG 2 z
+	METHOD method_13424 getEllipticalDistance (IILnet/minecraft/class_2338;IID)D
+		ARG 1 offsetX
+		ARG 2 offsetZ
 		ARG 3 pos
-		ARG 4 divisor1
-		ARG 5 divisor2
-		ARG 6 randomSine
+		ARG 4 sizeX
+		ARG 5 sizeZ
+		ARG 6 angle
 	METHOD method_13425 placeBlockOrSnow (Lnet/minecraft/class_2338;Lnet/minecraft/class_1936;Lnet/minecraft/class_5819;IIZZLnet/minecraft/class_2680;)V
 		ARG 1 pos
 		ARG 2 world
@@ -58,15 +69,25 @@ CLASS net/minecraft/class_3074 net/minecraft/world/gen/feature/IcebergFeature
 		ARG 5 offsetX
 		ARG 6 offsetY
 		ARG 7 offsetZ
-		ARG 12 randomSine
+		ARG 8 radius
+		ARG 9 sizeX
+		ARG 10 elliptical
+		ARG 11 sizeZ
+		ARG 12 angle
 		ARG 14 placeSnow
 		ARG 15 state
-	METHOD method_13427 (Lnet/minecraft/class_5819;III)I
+	METHOD method_13427 getLowerLayerRadius (Lnet/minecraft/class_5819;III)I
 		ARG 1 random
 		ARG 2 y
 		ARG 3 height
 		ARG 4 factor
-	METHOD method_13428 (Lnet/minecraft/class_5819;Lnet/minecraft/class_1936;IILnet/minecraft/class_2338;ZIDI)V
+	METHOD method_13428 carveHole (Lnet/minecraft/class_5819;Lnet/minecraft/class_1936;IILnet/minecraft/class_2338;ZIDI)V
 		ARG 1 random
 		ARG 2 world
+		ARG 3 factor
+		ARG 4 height
 		ARG 5 pos
+		ARG 6 elliptical
+		ARG 7 sizeX
+		ARG 8 angle
+		ARG 10 sizeZ

@@ -19,7 +19,7 @@ plugins {
 	id 'net.fabricmc.filament'
 }
 
-def minecraft_version = "26.4-rc-1"
+def minecraft_version = "26.4-rc-2"
 
 filament {
 	minecraftVersion = minecraft_version
@@ -138,7 +138,7 @@ import groovy.xml.XmlSlurper
 
 import java.util.zip.GZIPOutputStream
 
-def useMavenForIntermediary = true
+def useMavenForIntermediary = false
 
 if (useMavenForIntermediary) {
 	tasks.register('downloadIntermediary', ExtractMappingsTask) {

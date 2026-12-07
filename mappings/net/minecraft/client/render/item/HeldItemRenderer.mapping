@@ -33,6 +33,29 @@ CLASS net/minecraft/class_759 net/minecraft/client/render/item/HeldItemRenderer
 		ARG 3 light
 		ARG 4 arm
 		ARG 5 overlayRenderState
+	METHOD method_1_13451 transformActiveArm (Lnet/minecraft/class_4587;FFFLnet/minecraft/class_12122;)V
+		ARG 1 matrices
+		ARG 2 equipProgress
+		ARG 3 swingProgress
+		ARG 4 armParity
+		ARG 5 animationType
+	METHOD method_1_13452 transformHeldItem (Lnet/minecraft/class_1268;FLnet/minecraft/class_4587;Lnet/minecraft/class_1309$class_1_1432;ILnet/minecraft/class_1306;)V
+		ARG 1 hand
+		ARG 2 swingProgress
+		ARG 3 matrices
+		ARG 4 currentHandSwing
+		ARG 5 armParity
+		ARG 6 arm
+	METHOD method_1_13453 rotateHeldMap (Lnet/minecraft/class_4587;FF)V
+		ARG 1 matrices
+		ARG 2 pitch
+		ARG 3 equipProgress
+	METHOD method_1_13454 transformArm (Lnet/minecraft/class_4587;FFFF)V
+		ARG 1 matrices
+		ARG 2 equipProgress
+		ARG 3 swingProgress
+		ARG 4 sqrtSwingProgress
+		ARG 5 armParity
 	METHOD method_3216 renderArmHoldingMap (Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;ILnet/minecraft/class_1306;Lnet/minecraft/class_1_1460;)V
 		ARG 1 matrices
 		ARG 2 queue
@@ -55,6 +78,7 @@ CLASS net/minecraft/class_759 net/minecraft/client/render/item/HeldItemRenderer
 		ARG 3 light
 		ARG 4 equipProgress
 		ARG 5 swingProgress
+		ARG 6 hand
 		ARG 7 arm
 		ARG 8 overlayRenderState
 	METHOD method_3222 renderMapInOneHand (Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;IFLnet/minecraft/class_1268;Lnet/minecraft/class_1306;FLnet/minecraft/class_1_1460;Lnet/minecraft/class_1_1475;)V
@@ -62,6 +86,8 @@ CLASS net/minecraft/class_759 net/minecraft/client/render/item/HeldItemRenderer
 		ARG 2 queue
 		ARG 3 light
 		ARG 4 equipProgress
+		ARG 5 hand
+		ARG 6 arm
 		ARG 7 swingProgress
 		ARG 8 overlayRenderState
 		ARG 9 armsRenderState
@@ -99,12 +125,14 @@ CLASS net/minecraft/class_759 net/minecraft/client/render/item/HeldItemRenderer
 		ARG 7 overlayRenderState
 		ARG 8 armsRenderState
 	METHOD method_22976 renderItem (FLnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_1_1460;Lnet/minecraft/class_1_1475;)V
+		ARG 1 tickProgress
 		ARG 2 matrices
 		ARG 3 queue
 		ARG 4 overlayRenderState
 		ARG 5 armsRenderState
 	METHOD method_49340 applyBrushTransformation (Lnet/minecraft/class_4587;FLnet/minecraft/class_1306;F)V
 		ARG 1 matrices
+		ARG 2 tickProgress
 		ARG 3 arm
 		ARG 4 useTimeLeft
 	METHOD method_65816 swingArm (FLnet/minecraft/class_4587;ILnet/minecraft/class_1306;)V

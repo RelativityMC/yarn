@@ -5,11 +5,15 @@ CLASS net/minecraft/class_5282 net/minecraft/advancement/criterion/PlayerGenerat
 		ARG 1 player
 		ARG 2 lootTable
 	CLASS class_5283 Conditions
-		FIELD comp_2029 player Ljava/util/Optional;
 		FIELD field_47307 CODEC Lcom/mojang/serialization/Codec;
 		METHOD <init> (Ljava/util/Optional;Lnet/minecraft/class_6885;)V
 			ARG 1 playerPredicate
+		METHOD method_1_8838 (Lnet/minecraft/class_5321;Lnet/minecraft/class_6880;)Z
+			ARG 1 l
+		METHOD method_1_8839 create (Lnet/minecraft/class_6880;)Lnet/minecraft/class_175;
+			ARG 0 lootTable
 		METHOD method_27995 create (Lnet/minecraft/class_6885;)Lnet/minecraft/class_175;
+			ARG 0 lootTables
 		METHOD method_27996 test (Lnet/minecraft/class_5321;)Z
 			ARG 1 lootTable
 		METHOD method_55060 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;

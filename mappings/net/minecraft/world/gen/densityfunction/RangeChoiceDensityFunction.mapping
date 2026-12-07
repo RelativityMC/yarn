@@ -6,3 +6,7 @@ CLASS net/minecraft/class_6933 net/minecraft/world/gen/densityfunction/RangeChoi
 		METHOD method_1_10200 apply (F)F
 			ARG 1 value
 	CLASS class_1_1575 VariableSampler
+		METHOD method_1_10814 isInRange (F)Z
+			ARG 1 input
+		METHOD method_1_10815 selectSampler (Z)Lnet/minecraft/class_1_1519;
+			ARG 1 inRange

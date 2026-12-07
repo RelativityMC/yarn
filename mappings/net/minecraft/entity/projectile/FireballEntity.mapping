@@ -6,3 +6,5 @@ CLASS net/minecraft/class_1674 net/minecraft/entity/projectile/FireballEntity
 		ARG 2 owner
 		ARG 3 velocity
 		ARG 4 explosionPower
+	METHOD method_1_13456 createExplosion (Lnet/minecraft/class_3218;)V
+		ARG 1 world

@@ -34,6 +34,8 @@ CLASS net/minecraft/class_1_370 net/minecraft/entity/EntityFluidController
 		ARG 1 fluid
 	METHOD method_1_12103 onFluidCollision (Lnet/minecraft/class_3611;)V
 		ARG 1 fluid
+	METHOD method_1_13449 getCollidingFluidPos (Lnet/minecraft/class_6862;)Lnet/minecraft/class_2338;
+		ARG 1 fluidKey
 	CLASS class_1_371 Effect
 		FIELD field_1_2086 totalFluidVelocity Lnet/minecraft/class_243;
 		FIELD field_1_2087 affectingBlockCount I
@@ -51,6 +53,7 @@ CLASS net/minecraft/class_1_370 net/minecraft/entity/EntityFluidController
 		FIELD field_1_12079 effect Lnet/minecraft/class_1_370$class_1_371;
 		FIELD field_1_12080 reset Z
 		FIELD field_1_12282 nullifyFallDamageWithoutFeetSubmergence Z
+		FIELD field_1_13388 pos Lnet/minecraft/class_2338;
 		METHOD <init> (Lnet/minecraft/class_6880;)V
 			ARG 1 fluidKey
 		METHOD method_1_8757 shouldRemove ()Z

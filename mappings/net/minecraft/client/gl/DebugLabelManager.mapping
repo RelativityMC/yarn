@@ -14,10 +14,9 @@ CLASS net/minecraft/class_10861 net/minecraft/client/gl/DebugLabelManager
 		ARG 1 shader
 	METHOD method_68374 labelGlTexture (Lnet/minecraft/class_10868;)V
 		ARG 1 texture
-	METHOD method_68376 create (Lorg/lwjgl/opengl/GLCapabilities;ZLjava/util/Set;)Lnet/minecraft/class_10861;
+	METHOD method_68376 create (Lorg/lwjgl/opengl/GLCapabilities;Ljava/util/Set;)Lnet/minecraft/class_10861;
 		ARG 0 capabilities
-		ARG 1 debugEnabled
-		ARG 2 usedCapabilities
+		ARG 1 usedCapabilities
 	METHOD method_71165 popDebugGroup ()V
 	METHOD method_71166 pushDebugGroup (Ljava/util/function/Supplier;)V
 		ARG 1 labelGetter

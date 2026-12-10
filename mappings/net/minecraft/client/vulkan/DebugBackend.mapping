@@ -5,11 +5,10 @@ CLASS net/minecraft/class_1_671 net/minecraft/client/vulkan/DebugBackend
 	METHOD method_1_4015 setInstanceCreationOptions (Lorg/lwjgl/vulkan/VkInstanceCreateInfo;Lorg/lwjgl/system/MemoryStack;)V
 		ARG 1 instanceCreateInfo
 		ARG 2 memoryStack
-	METHOD method_1_4016 create (IZLjava/util/Set;Ljava/util/Set;)Lnet/minecraft/class_1_671;
+	METHOD method_1_4016 create (ILjava/util/Set;Ljava/util/Set;)Lnet/minecraft/class_1_671;
 		ARG 0 logLevel
-		ARG 1 useLabels
-		ARG 2 instanceExtensionProperties
-		ARG 3 enabledExtensions
+		ARG 1 instanceExtensionProperties
+		ARG 2 enabledExtensions
 	METHOD method_1_4017 destroyDebugUtilsMessenger (Lorg/lwjgl/vulkan/VkInstance;)V
 		ARG 1 instance
 	METHOD method_1_4018 isDebug ()Z
@@ -35,10 +34,8 @@ CLASS net/minecraft/class_1_671 net/minecraft/client/vulkan/DebugBackend
 		FIELD field_1_3426 STACK_WALKER Ljava/lang/StackWalker;
 		FIELD field_1_3427 debugUtilsMessenger J
 		FIELD field_1_3428 logLevelFlags I
-		FIELD field_1_3429 useLabels Z
-		METHOD <init> (IZ)V
+		METHOD <init> (I)V
 			ARG 1 logLevel
-			ARG 2 useLabels
 		METHOD method_1_4023 (Ljava/util/stream/Stream;)Ljava/lang/String;
 			ARG 0 stackFrames
 		METHOD method_1_4024 (Ljava/lang/StackWalker$StackFrame;)Z

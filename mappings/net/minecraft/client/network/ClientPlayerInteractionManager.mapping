@@ -1,5 +1,6 @@
 CLASS net/minecraft/class_636 net/minecraft/client/network/ClientPlayerInteractionManager
 	FIELD field_1_7542 BLOCK_BREAKING_COOLDOWN I
+	FIELD field_1_10523 currentBreakingDirection Lnet/minecraft/class_2350;
 	FIELD field_3712 client Lnet/minecraft/class_310;
 	FIELD field_3714 currentBreakingPos Lnet/minecraft/class_2338;
 	FIELD field_3715 currentBreakingProgress F
@@ -43,6 +44,7 @@ CLASS net/minecraft/class_636 net/minecraft/client/network/ClientPlayerInteracti
 		ARG 3 recipeBook
 		ARG 4 lastPlayerInput
 		ARG 5 lastSprinting
+		ARG 6 floatingItemAnimationManager
 	METHOD method_2902 updateBlockBreakingProgress (Lnet/minecraft/class_2338;Lnet/minecraft/class_2350;)Z
 		ARG 1 pos
 		ARG 2 direction
@@ -94,6 +96,7 @@ CLASS net/minecraft/class_636 net/minecraft/client/network/ClientPlayerInteracti
 		ARG 1 world
 		ARG 2 statHandler
 		ARG 3 recipeBook
+		ARG 4 floatingItemAnimationManager
 	METHOD method_32790 setGameModes (Lnet/minecraft/class_1934;Lnet/minecraft/class_1934;)V
 		ARG 1 gameMode
 		ARG 2 previousGameMode
@@ -125,3 +128,5 @@ CLASS net/minecraft/class_636 net/minecraft/client/network/ClientPlayerInteracti
 		ARG 1 pos
 		ARG 2 includeData
 	METHOD method_75407 attackWithPiercingWeapon (Lnet/minecraft/class_12126;Lnet/minecraft/class_12125;)V
+		ARG 1 swingComponent
+		ARG 2 piercingComponent

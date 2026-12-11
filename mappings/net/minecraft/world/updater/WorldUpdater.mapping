@@ -14,10 +14,15 @@ CLASS net/minecraft/class_1257 net/minecraft/world/updater/WorldUpdater
 	METHOD <init> (Lnet/minecraft/class_32$class_5143;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/class_7225$class_7874;ZZ)V
 		ARG 1 session
 		ARG 2 dataFixer
+		ARG 3 dynamicRegistries
 		ARG 4 eraseCache
 		ARG 5 recreateRegionFiles
 	METHOD method_1_479 getContextNbt (Lnet/minecraft/class_7871;Lnet/minecraft/class_5321;)Lnet/minecraft/class_2487;
+		ARG 0 dimensionOptionsRegistry
 		ARG 1 dimension
+	METHOD method_1_480 (Ljava/lang/Thread;Ljava/lang/Throwable;)V
+		ARG 1 thread
+		ARG 2 ex
 	METHOD method_1_481 (Lnet/minecraft/class_1_43$class_1_44;Lnet/minecraft/class_5321;)Lnet/minecraft/class_1_43$class_1_44;
 		ARG 0 builder
 		ARG 1 dimension

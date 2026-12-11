@@ -13,6 +13,7 @@ CLASS net/minecraft/class_1_715 net/minecraft/client/vulkan/VulkanCommandEncoder
 	FIELD field_1_9813 copyCommandBuffer Lorg/lwjgl/vulkan/VkCommandBuffer;
 	FIELD field_1_10738 currentDescriptorPool Lnet/minecraft/class_1_1698;
 	FIELD field_1_10739 freeDescriptorPools Lit/unimi/dsi/fastutil/objects/ReferenceList;
+	FIELD field_1_11631 LOGGER Lorg/slf4j/Logger;
 	METHOD <init> (Lnet/minecraft/class_1_679;)V
 		ARG 1 device
 	METHOD method_1_4258 wait (JJ)Z

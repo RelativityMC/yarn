@@ -1,6 +1,7 @@
 CLASS net/minecraft/class_10238 net/minecraft/client/realms/util/RealmsUploader
 	FIELD field_1_12516 uploadTask Lnet/minecraft/class_1_1966;
 	FIELD field_1_12517 v2 Lnet/minecraft/class_1_1979;
+	FIELD field_1_13396 V1_UPLOAD_SIZE_LIMIT J
 	FIELD field_54372 MAX_ATTEMPTS I
 	FIELD field_54373 LOGGER Lorg/slf4j/Logger;
 	FIELD field_54374 client Lnet/minecraft/class_4341;

@@ -26,6 +26,7 @@ CLASS net/minecraft/class_1_671 net/minecraft/client/vulkan/DebugBackend
 		ARG 5 labelSupplier
 	METHOD method_1_4022 createDebugUtilsMessenger (Lorg/lwjgl/vulkan/VkInstance;)V
 		ARG 1 instance
+	METHOD method_1_13466 getLastMessages ()Ljava/util/List;
 	CLASS class_1_672 NoDebug
 	CLASS class_1_673 Debug
 		FIELD field_1_3423 FLAGS_BY_LOG_LEVEL [I
@@ -34,6 +35,8 @@ CLASS net/minecraft/class_1_671 net/minecraft/client/vulkan/DebugBackend
 		FIELD field_1_3426 STACK_WALKER Ljava/lang/StackWalker;
 		FIELD field_1_3427 debugUtilsMessenger J
 		FIELD field_1_3428 logLevelFlags I
+		FIELD field_1_13394 MAX_SAVED_MESSAGES I
+		FIELD field_1_13395 lastMessages Ljava/util/Queue;
 		METHOD <init> (I)V
 			ARG 1 logLevel
 		METHOD method_1_4023 (Ljava/util/stream/Stream;)Ljava/lang/String;

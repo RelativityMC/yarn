@@ -18,8 +18,6 @@ CLASS net/minecraft/class_1_129 net/minecraft/client/gui/screen/option/EditGameR
 	METHOD method_1_1134 setRuleValue (Lnet/minecraft/class_12279;Ljava/lang/String;)V
 		ARG 1 gameRule
 		ARG 2 value
-	METHOD method_1_1135 (Ljava/util/List;Lnet/minecraft/class_12279;Ljava/lang/Object;Lnet/minecraft/class_5321;)V
-		ARG 3 key
 	METHOD method_1_1136 (Lnet/minecraft/class_12279;Ljava/lang/Object;)V
 		ARG 2 value
 	METHOD method_1_1137 (Z)V

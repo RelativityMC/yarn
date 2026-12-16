@@ -19,7 +19,7 @@ plugins {
 	id 'net.fabricmc.filament'
 }
 
-def minecraft_version = "26.4.1-rc-3"
+def minecraft_version = "26.4.1-rc-4"
 
 filament {
 	minecraftVersion = minecraft_version

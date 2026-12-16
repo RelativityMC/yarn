@@ -10,7 +10,7 @@ CLASS net/minecraft/class_10238 net/minecraft/client/realms/util/RealmsUploader
 	FIELD field_54378 worldId J
 	FIELD field_54380 progressTracker Lnet/minecraft/class_10239;
 	FIELD field_60173 options Lnet/minecraft/class_11306;
-	METHOD <init> (Ljava/nio/file/Path;Lnet/minecraft/class_11306;Lnet/minecraft/class_320;JLnet/minecraft/class_10239;)V
+	METHOD <init> (Ljava/nio/file/Path;Lnet/minecraft/class_11306;Lnet/minecraft/class_320;JLnet/minecraft/class_10239;Z)V
 		ARG 1 directory
 		ARG 2 options
 		ARG 3 session
